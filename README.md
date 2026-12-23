@@ -7,8 +7,8 @@ Lecteur de port P1 de compteur électrique belge, réalisé avec un **Waveshare 
 - [`ESPHome/ores-c3.yaml`](ESPHome/ores-c3.yaml) : configuration ESPHome complète et capteurs OBIS.
 - [`ESPHome/secrets.yaml.example`](ESPHome/secrets.yaml.example) : modèle des secrets locaux.
 - [`3D/ORES-Boitier.stl`](3D/ORES-Boitier.stl) et [`3D/ORES-Couvercle.stl`](3D/ORES-Couvercle.stl) : pièces imprimables du boîtier.
-- [`ESP32-C3-Zero-Pinout.png`](ESP32-C3-Zero-Pinout.png) : brochage du module.
-- [`RJ12-Brochage.svg`](RJ12-Brochage.svg) : photo du connecteur annotée avec les broches, les couleurs des fils et leurs connexions à l’ESP32-C3-Zero.
+- [`Pinouts/ESP32-C3-Zero-Pinout.png`](Pinouts/ESP32-C3-Zero-Pinout.png) : brochage du module.
+- [`Pinouts/RJ12-Brochage.svg`](Pinouts/RJ12-Brochage.svg) : photo du connecteur annotée avec les broches, les couleurs des fils et leurs connexions à l’ESP32-C3-Zero.
 - `pictures/ESP32-C3-Zero.jpeg`, `pictures/Final.jpeg` et `pictures/Solder.jpeg` : photos du module, du montage terminé et des soudures.
 - [`pictures/Placement-public.png`](pictures/Placement-public.png) : photo du compteur avec l’écran, le numéro de série et les codes d’identification masqués.
 
@@ -25,7 +25,7 @@ Les liens d’achat sont fournis à titre indicatif et peuvent changer ou ne plu
 
 ## Câblage RJ12
 
-![Brochage RJ12 annoté avec les couleurs de fils et les connexions ESP32-C3-Zero](RJ12-Brochage.svg)
+![Brochage RJ12 annoté avec les couleurs de fils et les connexions ESP32-C3-Zero](Pinouts/RJ12-Brochage.svg)
 
 | Broche P1 | Signal | Couleur notée | ESP32-C3-Zero |
 | --- | --- | --- | --- |
