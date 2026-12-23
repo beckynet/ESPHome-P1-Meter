@@ -4,24 +4,25 @@ Lecteur de port P1 de compteur électrique belge, réalisé avec un **Waveshare 
 
 ## Contenu
 
-- [`ores-c3.yaml`](ores-c3.yaml) : configuration ESPHome complète et capteurs OBIS.
-- [`ORES-Boitier.stl`](ORES-Boitier.stl) et [`ORES-Couvercle.stl`](ORES-Couvercle.stl) : pièces imprimables du boîtier.
+- [`ESPHome/ores-c3.yaml`](ESPHome/ores-c3.yaml) : configuration ESPHome complète et capteurs OBIS.
+- [`ESPHome/secrets.yaml.example`](ESPHome/secrets.yaml.example) : modèle des secrets locaux.
+- [`3D/ORES-Boitier.stl`](3D/ORES-Boitier.stl) et [`3D/ORES-Couvercle.stl`](3D/ORES-Couvercle.stl) : pièces imprimables du boîtier.
 - [`ESP32-C3-Zero-Pinout.png`](ESP32-C3-Zero-Pinout.png) : brochage du module.
 - [`RJ12-Brochage.svg`](RJ12-Brochage.svg) : photo du connecteur annotée avec les broches, les couleurs des fils et leurs connexions à l’ESP32-C3-Zero.
 - [`RJ12.jpg`](RJ12.jpg) et [`RJ12 Pinout.txt`](RJ12%20Pinout.txt) : photo d’origine et brochage en texte.
-- [`Matériel nécessaire et liens.txt`](Mat%C3%A9riel%20n%C3%A9cessaire%20et%20liens.txt) : liste de matériel et liens d’achat d’origine.
 - `pictures/ESP32-C3-Zero.jpeg`, `pictures/Final.jpeg` et `pictures/Solder.jpeg` : photos du module, du montage terminé et des soudures.
 - [`pictures/Placement-public.png`](pictures/Placement-public.png) : photo du compteur avec l’écran, le numéro de série et les codes d’identification masqués.
 
 ## Matériel
 
-- Waveshare ESP32-C3-Zero. Le choix du C3 est lié à la limite d’alimentation de **250 mA** indiquée pour le port du compteur; l’ESP32-C6-Zero essayé ici ne fonctionnait pas.
-- Connecteur RJ12 et câble UTP.
-- Pince à sertir RJ11/RJ12/RJ45.
-- Fer à souder et accessoires.
-- Boîtier et couvercle imprimés à partir des fichiers STL fournis.
+- **Carte** : [Waveshare ESP32-C3-Zero](https://www.amazon.com.be/D%C3%A9veloppement-ESP32-C3FN4-Processeur-Fonctionnement-Multifonctions/dp/B0CHYJVZ1V/). Le choix du C3 est lié à la limite d’alimentation de **250 mA** indiquée pour le port du compteur; l’ESP32-C6-Zero essayé ici ne fonctionnait pas.
+- **Connecteur** : [RJ12](https://www.amazon.com.be/QUARKZMAN-Modulaire-T%C3%A9l%C3%A9phone-Connecteurs-Transparent/dp/B0DS66CPG4/).
+- **Câble** : câble UTP.
+- **Sertissage** : [pince RJ11/RJ12/RJ45](https://www.amazon.com.be/deleyCON-Modulaires-T%C3%A9l%C3%A9phone-Coupe-C%C3%A2ble-D%C3%A9nudeur/dp/B08R1YY6Y7/).
+- **Assemblage** : fer à souder et accessoires.
+- **Boîtier** : imprimer les fichiers STL dans [`3D/`](3D/).
 
-Les liens d’achat d’origine sont dans le fichier de matériel. Ils peuvent changer ou ne plus être disponibles.
+Les liens d’achat sont fournis à titre indicatif et peuvent changer ou ne plus être disponibles.
 
 ## Câblage RJ12
 
@@ -40,12 +41,12 @@ La configuration utilise aussi **GPIO5** comme RTS secondaire et **GPIO21** comm
 
 ## Configuration et installation
 
-1. Copier `secrets.yaml.example` vers `secrets.yaml` dans le même dossier que `ores-c3.yaml`.
+1. Dans le dossier [`ESPHome/`](ESPHome/), copier `secrets.yaml.example` vers `secrets.yaml`.
 2. Remplacer toutes les valeurs d’exemple. Générer une clé API ESPHome valide et des mots de passe uniques pour OTA, le point d’accès de secours et le serveur web.
-3. Ajouter `ores-c3.yaml` au tableau de bord ESPHome ou compiler avec ESPHome depuis le dossier du projet.
+3. Ajouter [`ESPHome/ores-c3.yaml`](ESPHome/ores-c3.yaml) au tableau de bord ESPHome ou compiler avec ESPHome depuis le dossier `ESPHome/`.
 4. Flasher le Waveshare ESP32-C3-Zero, puis intégrer l’appareil à Home Assistant via l’API ESPHome.
 
-Le fichier `secrets.yaml` est ignoré par Git. Ne pas y mettre les secrets dans un fichier suivi par Git.
+Le fichier `ESPHome/secrets.yaml` est ignoré par Git. Ne pas y mettre les secrets dans un fichier suivi par Git.
 
 ## Détails de la configuration
 
