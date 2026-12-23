@@ -1,8 +1,0 @@
-RJ12 Pinout
-
-Grey: 5V
-Cyan: RTS
-Red: Data GND
-Green: Non Used
-Yellow: TX
-Dark Blue: GND
