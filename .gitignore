@@ -1,0 +1,12 @@
+# ESPHome secrets and generated files
+secrets.yaml
+.esphome/
+*.bin
+*.elf
+*.map
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
