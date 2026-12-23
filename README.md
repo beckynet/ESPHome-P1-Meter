@@ -9,7 +9,6 @@ Lecteur de port P1 de compteur électrique belge, réalisé avec un **Waveshare 
 - [`3D/ORES-Boitier.stl`](3D/ORES-Boitier.stl) et [`3D/ORES-Couvercle.stl`](3D/ORES-Couvercle.stl) : pièces imprimables du boîtier.
 - [`ESP32-C3-Zero-Pinout.png`](ESP32-C3-Zero-Pinout.png) : brochage du module.
 - [`RJ12-Brochage.svg`](RJ12-Brochage.svg) : photo du connecteur annotée avec les broches, les couleurs des fils et leurs connexions à l’ESP32-C3-Zero.
-- [`RJ12.jpg`](RJ12.jpg) et [`RJ12 Pinout.txt`](RJ12%20Pinout.txt) : photo d’origine et brochage en texte.
 - `pictures/ESP32-C3-Zero.jpeg`, `pictures/Final.jpeg` et `pictures/Solder.jpeg` : photos du module, du montage terminé et des soudures.
 - [`pictures/Placement-public.png`](pictures/Placement-public.png) : photo du compteur avec l’écran, le numéro de série et les codes d’identification masqués.
 
